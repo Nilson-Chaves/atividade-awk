@@ -1,0 +1,4 @@
+101 Teclado 5 150.00
+102 Mouse 10 45.50
+103 Monitor 2 800.00
+104 Cabo_HDMI 20 15.00
